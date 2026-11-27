@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untukmu, Cika Meysha Shahara 🌸</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,700&family=Dancing+Script:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== WARNA — ganti di sini kalau mau ===== */
+:root{--b1:#FFF0F3;--b2:#FFE5EC;--sk:#FFB3C6;--rg:#FB6F92;--rd:#E11D48;--gold:#FDE68A;--ink:#5b2240;
+--glass:rgba(255,255,255,.45);--glass-b:rgba(255,255,255,.7)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--b1),var(--b2) 50%,#ffd6e2);background-attachment:fixed;overflow-x:hidden;padding-top:env(safe-area-inset-top,0)}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;line-height:1.1}
+.hand{font-family:'Dancing Script',cursive}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+section{max-width:1040px;margin:0 auto;padding:90px 20px 30px}
+.glass{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--glass-b);box-shadow:0 10px 40px rgba(251,111,146,.2);border-radius:26px}
+.title{text-align:center;font-size:clamp(2rem,6vw,3.2rem);color:var(--rd);margin-bottom:8px}
+.sub{text-align:center;margin-bottom:30px;color:var(--rg);font-size:1.5rem}
+
+/* ===== PRELOADER ===== */
+#pre{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;background:linear-gradient(160deg,var(--b1),var(--sk));transition:opacity .6s,visibility .6s}
+#pre.gone{opacity:0;visibility:hidden}
+#pre svg{width:130px;animation:spin 6s linear infinite}
+#pre p{font-size:1.7rem;color:var(--rd);animation:fade 1.2s ease both .3s}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+
+/* ===== SVG BUNGA ===== */
+.pet{fill:var(--sk);fill-opacity:.55;stroke:var(--rd);stroke-width:1.6;stroke-dasharray:140;stroke-dashoffset:140;transform-box:fill-box;transform-origin:50% 100%;animation:draw 1.6s ease forwards,bloom 3.2s ease-in-out infinite alternate 1.6s}
+.pet:nth-child(2){animation-delay:.15s,1.75s}.pet:nth-child(3){animation-delay:.3s,1.9s}.pet:nth-child(4){animation-delay:.45s,2.05s}.pet:nth-child(5){animation-delay:.6s,2.2s}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes bloom{to{transform:scale(1.1)}}
+.vine{fill:none;stroke:var(--rg);stroke-width:2;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 3s ease forwards .5s}
+
+/* ===== NAVBAR ===== */
+nav{position:fixed;top:calc(10px + env(safe-area-inset-top,0));left:50%;transform:translateX(-50%);z-index:50;width:min(92%,640px);display:flex;align-items:center;justify-content:space-between;padding:8px 14px 8px 20px;border-radius:50px}
+nav b{font-family:'Dancing Script',cursive;font-size:1.4rem;color:var(--rd)}
+nav div{display:flex;gap:14px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-size:.82rem;font-weight:500}
+#mus{border:0;background:var(--rg);color:#fff;width:42px;height:34px;border-radius:20px;display:flex;gap:2px;align-items:flex-end;justify-content:center;padding:9px 0;cursor:pointer}
+#mus i{width:3px;height:6px;background:#fff;border-radius:2px}
+#mus.on i{animation:eq .7s ease-in-out infinite alternate}
+#mus.on i:nth-child(2){animation-delay:.2s}#mus.on i:nth-child(3){animation-delay:.4s}#mus.on i:nth-child(4){animation-delay:.1s}
+@keyframes eq{to{height:16px}}
+@media(max-width:520px){nav a{display:none}}
+
+/* ===== HERO ===== */
+#hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:100px}
+.arch-wrap{position:relative;width:min(70vw,290px);aspect-ratio:3/4}
+.arch{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;border:5px solid #fff;animation:pulse 3s ease-in-out infinite}
+.arch img{width:100%;height:100%;object-fit:cover}
+@keyframes pulse{50%{box-shadow:0 0 70px 18px rgba(251,111,146,.55)}0%,100%{box-shadow:0 0 30px 6px rgba(255,179,198,.6)}}
+.corner{position:absolute;width:90px;pointer-events:none}
+.c1{top:-26px;left:-40px}.c2{top:-26px;right:-40px;transform:scaleX(-1)}.c3{bottom:-26px;left:-40px;transform:scaleY(-1)}.c4{bottom:-26px;right:-40px;transform:scale(-1)}
+#hero h1{font-size:clamp(2.4rem,9vw,4.4rem);color:var(--rd);margin-top:34px}
+.role{font-size:1.6rem;color:var(--rg)}
+.tag{min-height:3.2em;max-width:480px;margin:10px auto 20px;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.25rem}
+.tag:after{content:'|';animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.btn{position:relative;overflow:hidden;border:0;border-radius:40px;padding:14px 34px;font:600 1rem 'Plus Jakarta Sans',sans-serif;color:#fff;background:linear-gradient(135deg,var(--rg),var(--rd));cursor:pointer;box-shadow:0 8px 25px rgba(225,29,72,.35)}
+.rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.6);transform:scale(0);animation:rip .7s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+
+/* ===== ABOUT ===== */
+.about{padding:34px 26px;text-align:center;max-width:640px;margin:0 auto}
+.about p{line-height:1.8;margin:12px 0 20px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.badge{padding:9px 18px;border-radius:30px;background:linear-gradient(135deg,#fff,var(--b2));border:1px solid var(--sk);font-size:.9rem;cursor:pointer;user-select:none}
+.badge.bn{animation:bn .7s}
+@keyframes bn{30%{transform:translateY(-18px) scale(1.12)}55%{transform:translateY(0) scale(.95)}75%{transform:translateY(-6px)}}
+
+/* ===== GALERI ===== */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;perspective:1000px}
+@media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr);gap:22px}}
+.card{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4;cursor:pointer;transform-style:preserve-3d;transition:transform .15s,box-shadow .3s;border:4px solid #fff;box-shadow:0 8px 24px rgba(251,111,146,.3);background:var(--sk)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card .sh{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(253,230,138,.65),rgba(251,111,146,.25) 30%,transparent 60%);mix-blend-mode:soft-light;opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover .sh,.card.t .sh{opacity:1}
+.card figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;color:#fff;font:italic 700 1.1rem 'Cormorant Garamond',serif;background:linear-gradient(transparent,rgba(120,20,60,.7))}
+.card.fade{opacity:0;transform:translateY(30px)}.card{transition:opacity .8s,transform .15s}
+
+/* ===== LIGHTBOX ===== */
+#lb{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:20px;background:rgba(255,229,236,.6);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+#lb.open{display:flex}
+#lb .box{max-width:min(92vw,460px);text-align:center;animation:zin .45s cubic-bezier(.2,1.2,.4,1)}
+@keyframes zin{from{transform:scale(.6);opacity:0}}
+#lb img{max-width:100%;max-height:58vh;border-radius:20px;border:5px solid #fff;box-shadow:0 20px 60px rgba(225,29,72,.35)}
+#lb h3{font-size:1.9rem;color:var(--rd);margin-top:12px}
+#lb p{line-height:1.6;margin-top:4px}
+.lbb{position:absolute;top:50%;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--rd);font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+#pv{left:10px}#nx{right:10px}#cl{top:calc(16px + env(safe-area-inset-top,0));right:16px}
+
+/* ===== AMPLOP 3D ===== */
+.envs{display:flex;flex-direction:column;align-items:center;padding-top:20px}
+.env{position:relative;width:min(88vw,320px);height:210px;margin-top:150px;cursor:pointer;perspective:900px;transition:margin .8s}
+.env.open{margin-bottom:130px}
+.env .back{position:absolute;inset:0;background:#ffc2d4;border-radius:8px;box-shadow:0 14px 34px rgba(225,29,72,.3)}
+.flap{position:absolute;top:0;left:0;right:0;height:110px;background:linear-gradient(#ffa6bf,#ffb3c6);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s,z-index 0s .4s;z-index:4;transform-style:preserve-3d}
+.env.open .flap{transform:rotateX(180deg);z-index:1;transition:transform .8s,z-index 0s .4s}
+.front{position:absolute;inset:0;z-index:3;background:linear-gradient(135deg,#ffb3c6 50%,transparent 50%) left/50% 100% no-repeat,linear-gradient(225deg,#ffa6bf 50%,transparent 50%) right/50% 100% no-repeat;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:8px}
+.front:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#ff9db8,#ffc2d4 60%)}
+.front{clip-path:polygon(0 100%,0 30%,50% 62%,100% 30%,100% 100%)}
+.seal{position:absolute;top:75px;left:50%;width:56px;height:56px;margin-left:-28px;z-index:5;transition:opacity .4s,transform .4s;filter:drop-shadow(0 4px 6px rgba(120,0,30,.4));animation:hb 1.4s infinite}
+.env.open .seal{opacity:0;transform:scale(1.8)}
+.letter{position:absolute;left:5%;right:5%;top:12px;height:170px;z-index:2;background:#fffdf7;border-radius:6px;padding:20px 18px;overflow:hidden;text-align:center;transition:transform .9s .5s,height .9s .5s,z-index 0s .9s;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.env.open .letter{transform:translateY(-175px);height:330px;z-index:6;overflow:auto}
+.letter h3{color:var(--rd);font-size:1.6rem}
+.letter p{font:600 1.15rem/1.6 'Dancing Script',cursive;margin-top:8px;white-space:pre-line}
+.hint{margin-top:26px;color:var(--rg)}
+
+/* ===== FOOTER ===== */
+footer{text-align:center;padding:60px 20px 40px}
+.heart{width:64px;animation:hb 1.2s infinite}
+@keyframes hb{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.2)}30%{transform:scale(1.05)}}
+.seal.hbx{}footer p{margin:10px 0;font-size:1.6rem;color:var(--rd)}
+footer a{color:var(--rd);margin:0 10px;text-decoration:none;font-weight:600}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+
+<!-- ===== SVG SIMBOL (bunga & hati) — dipakai ulang ===== -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="fl" viewBox="0 0 100 100"><g transform="translate(50 50)">
+<path class="pet" d="M0 0C-16-14-14-40 0-46C14-40 16-14 0 0Z"/>
+<path class="pet" transform="rotate(72)" d="M0 0C-16-14-14-40 0-46C14-40 16-14 0 0Z"/>
+<path class="pet" transform="rotate(144)" d="M0 0C-16-14-14-40 0-46C14-40 16-14 0 0Z"/>
+<path class="pet" transform="rotate(216)" d="M0 0C-16-14-14-40 0-46C14-40 16-14 0 0Z"/>
+<path class="pet" transform="rotate(288)" d="M0 0C-16-14-14-40 0-46C14-40 16-14 0 0Z"/>
+<circle r="5" fill="#FDE68A"/></g></symbol>
+<symbol id="ht" viewBox="0 0 32 30"><path d="M16 29C-8 12 5-4 16 6C27-4 40 12 16 29Z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<!-- ===== PRELOADER (1,5 detik) ===== -->
+<div id="pre"><svg viewBox="0 0 100 100"><use href="#fl"/></svg><p class="hand">Sebuah kejutan untukmu…</p></div>
+
+<canvas id="fx"></canvas>
+
+<!-- ===== MUSIK LATAR =====
+ Taruh file MP3 di folder yang sama, lalu ganti src di bawah, mis. src="lagu-kita.mp3".
+ Kalau src dibiarkan kosong, musik lembut bawaan (Web Audio) akan diputar sebagai cadangan. -->
+<audio id="bg-music" loop src=""></audio>
+
+<nav class="glass">
+ <b>for you ♡</b>
+ <div><a href="#about">Tentang</a><a href="#galeri">Galeri</a><a href="#surat">Surat</a>
+ <button id="mus" aria-label="Putar musik"><i></i><i></i><i></i><i></i></button></div>
+</nav>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="hero">
+ <div class="arch-wrap">
+  <div class="arch">
+   <!-- GANTI FOTO HEADER DI SINI -->
+   <img id="hdr" src="cika3.jpg" alt="Foto header">
+  </div>
+  <svg class="corner c1" viewBox="0 0 100 100"><use href="#fl"/><path class="vine" d="M50 50C70 80 90 60 98 98"/></svg>
+  <svg class="corner c2" viewBox="0 0 100 100"><use href="#fl"/><path class="vine" d="M50 50C70 80 90 60 98 98"/></svg>
+  <svg class="corner c3" viewBox="0 0 100 100"><use href="#fl"/><path class="vine" d="M50 50C70 80 90 60 98 98"/></svg>
+  <svg class="corner c4" viewBox="0 0 100 100"><use href="#fl"/><path class="vine" d="M50 50C70 80 90 60 98 98"/></svg>
+ </div>
+ <!-- GANTI NAMA & PERAN -->
+ <h1>Cika Meysha Shahara</h1>
+ <div class="role hand">[Pelajar]</div>
+ <!-- GANTI TAGLINE PUJIAN (teks diketik otomatis) -->
+ <p class="tag" id="tag" data-text="[Setiap karya dan senyummu selalu punya cara untuk membuat dunia lebih indah]"></p>
+ <button class="btn" id="go">Jelajahi Karyanya</button>
+</section>
+
+<!-- ===== TENTANG DIA ===== -->
+<section id="about">
+ <h2 class="title">Tentang Dia</h2><div class="sub hand">sedikit cerita tentang seseorang yang spesial</div>
+ <div class="glass about">
+  <!-- GANTI PROFIL SINGKAT -->
+  <p>[Tulis profil singkat dia di sini: siapa dia, apa yang dia cintai, dan apa yang membuatnya istimewa bagimu.]</p>
+  <!-- GANTI LENCANA HOBI/KEAHLIAN (tambah/kurangi baris <span class="badge">) -->
+  <div class="badges">
+   <span class="badge">✨ Berprestasi</span><span class="badge">📸 Fotografi</span><span class="badge">🌸 Penuh Cinta</span>
+   <span class="badge">🎧 Musik</span><span class="badge">✨ Kreatif</span><span class="badge">🌸 Penyayang</span>
+  </div>
+ </div>
+</section>
+
+<!-- ===== GALERI (6 foto) =====
+ Edit: src = path foto, <figcaption> & data-title = judul, data-story = cerita lengkap di lightbox -->
+<section id="galeri">
+ <h2 class="title">Portofolio &amp; Momen</h2><div class="sub hand">setiap gambar punya cerita</div>
+ <div class="grid">
+  <!-- FOTO PORTOFOLIO 1 -->
+  <figure class="card" data-title="Foto 1" data-story="[Cerita singkat momen / karya nomor 1]"><img src="cika.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 1]</figcaption></figure>
+  <!-- FOTO PORTOFOLIO 2 -->
+  <figure class="card" data-title="Foto 2" data-story="[Cerita singkat momen / karya nomor 2]"><img src="foto2.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 2]</figcaption></figure>
+  <!-- FOTO PORTOFOLIO 3 -->
+  <figure class="card" data-title="Foto 3" data-story="[Cerita singkat momen / karya nomor 3]"><img src="foto3.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 3]</figcaption></figure>
+  <!-- FOTO PORTOFOLIO 4 -->
+  <figure class="card" data-title="Foto 4" data-story="[Cerita singkat momen / karya nomor 4]"><img src="foto4.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 4]</figcaption></figure>
+  <!-- FOTO PORTOFOLIO 5 -->
+  <figure class="card" data-title="Foto 5" data-story="[Cerita singkat momen / karya nomor 5]"><img src="foto5.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 5]</figcaption></figure>
+  <!-- FOTO PORTOFOLIO 6 -->
+  <figure class="card" data-title="Foto 6" data-story="[Cerita singkat momen / karya nomor 6]"><img src="foto6.jpg" alt=""><i class="sh"></i><figcaption>[Judul Karya 6]</figcaption></figure>
+ </div>
+</section>
+
+<!-- ===== AMPLOP SURAT ===== -->
+<section id="surat" class="envs">
+ <h2 class="title">Satu Surat Kecil</h2><div class="sub hand">untuk dibuka olehmu</div>
+ <div class="env" id="env">
+  <div class="back"></div>
+  <div class="letter">
+   <!-- GANTI ISI PESAN KEJUTAN (Enter = baris baru) -->
+   <h3>Untuk Cika Meysha Shahara</h3>
+   <p>Terima kasih sudah hadir dan membuat hari-hariku
+lebih indah dari yang pernah kubayangkan.
+Kamu karya terbaik yang pernah kutemui.
+
+Dengan cinta,
+anonim ♡</p>
+  </div>
+  <div class="front"></div>
+  <div class="flap"></div>
+  <svg class="seal" viewBox="0 0 32 30" style="color:#c8102e"><use href="#ht"/></svg>
+ </div>
+ <p class="hint hand" style="font-size:1.4rem">sentuh amplopnya ♡</p>
+</section>
+</main>
+
+<footer>
+ <svg class="heart" viewBox="0 0 32 30" style="color:var(--rd)"><use href="#ht"/></svg>
+ <p class="hand">Dibuat dengan cinta, untukmu</p>
+ <!-- GANTI LINK SOSIAL MEDIA -->
+ <a href="https://www.instagram.com/shaharaa_m?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==">Instagram</a><a href="https://www.tiktok.com/@akuciiarab?_r=ZS-9BlGptZ2e1Z">TikTok</a>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lb"><button class="lbb" id="cl">✕</button><button class="lbb" id="pv">‹</button><button class="lbb" id="nx">›</button>
+ <div class="box"><img id="li" alt=""><h3 id="lt"></h3><p id="ls"></p></div></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* Placeholder otomatis jika foto belum diganti / tidak ditemukan */
+const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE5EC"/><stop offset="1" stop-color="#FB6F92"/></linearGradient></defs><rect width="300" height="400" fill="url(#g)"/><text x="150" y="210" font-size="60" text-anchor="middle">🌸</text></svg>');
+$$('img').forEach(i=>i.onerror=()=>{i.onerror=null;i.src=PH});
+
+/* Preloader 1,5 detik */
+setTimeout(()=>$('#pre').classList.add('gone'),1500);
+
+/* Typewriter */
+(()=>{const el=$('#tag'),t=el.dataset.text;let i=0;setTimeout(function k(){if(i<=t.length){el.firstChild?el.firstChild.nodeValue=t.slice(0,i):el.prepend(t.slice(0,i));i++;setTimeout(k,45)}},1700)})();
+
+/* Ripple + scroll */
+$('#go').addEventListener('click',e=>{const b=e.currentTarget,r=b.getBoundingClientRect(),s=document.createElement('span');
+ s.className='rip';s.style.cssText=`width:60px;height:60px;left:${e.clientX-r.left-30}px;top:${e.clientY-r.top-30}px`;b.appendChild(s);setTimeout(()=>s.remove(),700);
+ $('#galeri').scrollIntoView({behavior:'smooth'})});
+
+/* Badge bouncing */
+$$('.badge').forEach(b=>b.addEventListener('pointerdown',()=>{b.classList.remove('bn');void b.offsetWidth;b.classList.add('bn')}));
+
+/* Reveal kartu */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('fade');io.unobserve(e.target)}}),{threshold:.15});
+$$('.card').forEach((c,i)=>{c.classList.add('fade');c.style.transitionDelay=(i%3)*.12+'s,0s';io.observe(c)});
+
+/* 3D tilt + holographic shimmer */
+$$('.card').forEach(c=>{
+ const mv=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  c.style.transform=`rotateY(${(x-.5)*18}deg) rotateX(${(.5-y)*18}deg) scale(1.03)`;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.classList.add('t')};
+ const out=()=>{c.style.transform='';c.classList.remove('t')};
+ c.addEventListener('pointermove',mv);c.addEventListener('pointerleave',out);c.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')out()});
+});
+
+/* Lightbox + swipe */
+const cards=$$('.card');let cur=0;
+function show(i){cur=(i+cards.length)%cards.length;const c=cards[cur];$('#li').src=c.querySelector('img').src;$('#lt').textContent=c.dataset.title;$('#ls').textContent=c.dataset.story;
+ const b=$('#lb .box');b.style.animation='none';void b.offsetWidth;b.style.animation=''}
+cards.forEach((c,i)=>c.addEventListener('click',()=>{show(i);$('#lb').classList.add('open')}));
+$('#cl').onclick=()=>$('#lb').classList.remove('open');$('#pv').onclick=()=>show(cur-1);$('#nx').onclick=()=>show(cur+1);
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')$('#cl').click()});
+document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('open'))return;if(e.key==='Escape')$('#cl').click();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=0;$('#lb').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+$('#lb').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+
+/* ===== CANVAS: sakura 3D + kunang-kunang + burst ===== */
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2);
+const rs=()=>{W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0)};rs();addEventListener('resize',rs);
+const mob=W<700,R=Math.random;
+const petals=Array.from({length:mob?16:30},()=>({x:R()*W,y:R()*H,s:8+R()*10,a:R()*6,va:(R()-.5)*.03,f:R()*6,vf:.02+R()*.03,vy:.5+R()*.8,ph:R()*6,c:R()<.5?'#FFB3C6':'#FFC9D8'}));
+const flies=Array.from({length:mob?14:24},()=>({x:R()*W,y:R()*H,r:3+R()*6,ph:R()*6,sp:.2+R()*.4}));
+const bits=[];
+function petal(p,s,c){cx.beginPath();cx.moveTo(0,0);cx.bezierCurveTo(-s,-s*.6,-s*.6,-s*1.6,0,-s*1.4);cx.bezierCurveTo(s*.6,-s*1.6,s,-s*.6,0,0);cx.fillStyle=c;cx.fill()}
+function heart(s,c){cx.beginPath();cx.moveTo(0,s*.4);cx.bezierCurveTo(-s*1.2,-s*.4,-s*.5,-s,0,-s*.4);cx.bezierCurveTo(s*.5,-s,s*1.2,-s*.4,0,s*.4);cx.fillStyle=c;cx.fill()}
+function star(s){cx.beginPath();for(let i=0;i<8;i++){const r=i%2?s*.3:s;cx.lineTo(Math.cos(i*Math.PI/4)*r,Math.sin(i*Math.PI/4)*r)}cx.closePath();cx.fillStyle='#FDE68A';cx.fill()}
+function burst(x,y,n=16,rain){for(let i=0;i<n;i++){const a=R()*6.28,v=rain?0:2+R()*5,t=R();
+ bits.push({x:rain?R()*W:x,y:rain?-20:y,vx:Math.cos(a)*v,vy:rain?1+R()*2:Math.sin(a)*v-2,t:t<.4?0:t<.75?1:2,s:5+R()*7,a:R()*6,va:(R()-.5)*.3,l:1,d:.012+R()*.01,g:rain?.01:.12})}}
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY));
+let last=0,run=true;document.addEventListener('visibilitychange',()=>{run=!document.hidden;if(run)requestAnimationFrame(loop)});
+function loop(t){if(!run)return;requestAnimationFrame(loop);if(t-last<14)return;last=t;cx.clearRect(0,0,W,H);
+ flies.forEach(f=>{f.ph+=.015;f.x+=Math.sin(f.ph)*f.sp;f.y+=Math.cos(f.ph*.7)*f.sp*.6;if(f.x<-20)f.x=W+20;if(f.x>W+20)f.x=-20;if(f.y<-20)f.y=H+20;if(f.y>H+20)f.y=-20;
+  const g=cx.createRadialGradient(f.x,f.y,0,f.x,f.y,f.r*3),o=.45+.45*Math.sin(f.ph*3);g.addColorStop(0,`rgba(253,230,138,${o})`);g.addColorStop(1,'rgba(253,230,138,0)');cx.fillStyle=g;cx.fillRect(f.x-f.r*3,f.y-f.r*3,f.r*6,f.r*6)});
+ petals.forEach(p=>{p.ph+=.02;p.y+=p.vy;p.x+=Math.sin(p.ph)*.8+.4;p.a+=p.va;p.f+=p.vf;if(p.y>H+20){p.y=-20;p.x=R()*W}if(p.x>W+20)p.x=-20;
+  cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.scale(Math.cos(p.f),1);cx.globalAlpha=.8;petal(p,p.s,p.c);cx.restore()});
+ for(let i=bits.length-1;i>=0;i--){const b=bits[i];b.vy+=b.g;b.x+=b.vx;b.y+=b.vy;b.vx*=.99;b.a+=b.va;b.l-=b.d;if(b.l<=0||b.y>H+30){bits.splice(i,1);continue}
+  cx.save();cx.translate(b.x,b.y);cx.rotate(b.a);cx.globalAlpha=Math.min(1,b.l*1.5);b.t===0?petal(0,b.s,'#FB6F92'):b.t===1?heart(b.s,'#E11D48'):star(b.s);cx.restore()}}
+requestAnimationFrame(loop);
+
+/* ===== Amplop ===== */
+$('#env').addEventListener('click',()=>{const e=$('#env');if(e.classList.contains('open'))return;e.classList.add('open');
+ setTimeout(()=>{burst(0,0,70,true);setTimeout(()=>burst(0,0,50,true),900)},900)});
+
+/* ===== Musik: MP3 jika ada, cadangan Web Audio lembut ===== */
+const au=$('#bg-music'),mb=$('#mus');let ctx,pad,on=false,timer;
+function synth(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();
+ const n=[261.6,329.6,392,493.9,440,349.2,392,329.6];let i=0;
+ const play=()=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=n[i++%n.length];
+  g.gain.setValueAtTime(0,ctx.currentTime);g.gain.linearRampToValueAtTime(.12,ctx.currentTime+.1);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+1.8);
+  o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+1.9)};play();timer=setInterval(play,900)}
+mb.addEventListener('click',()=>{on=!on;mb.classList.toggle('on',on);
+ if(au.getAttribute('src')){on?au.play().catch(()=>{}):au.pause()}else{on?synth():clearInterval(timer)}});
+</script>
+</body>
+</html>
